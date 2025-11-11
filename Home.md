@@ -33,10 +33,9 @@ An elevated role that can submit and review book submissions, and manage invites
 
 ## 5. Owner  
 
-The founder and the webmaster have full access. They can "impersonate" any other user type in order to view the site through their eyes. This is especially helpful for seeing what their dashboard looks like.
+The founder and the webmaster have full access. They can "impersonate" any other role in order to view the site through their eyes. This is especially helpful for seeing what the dashboard looks like to a different role.
 
 <img width="464" height="133" alt="Brave Browser 2025-11-11 11 03 56" src="https://github.com/user-attachments/assets/00d95ca9-b95b-40c6-9652-018f6634de12" />
-
 
 # Implementation
 
