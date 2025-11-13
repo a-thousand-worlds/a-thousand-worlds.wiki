@@ -2,7 +2,7 @@ Books can be submitted to the directory by [Contributors](https://github.com/a-t
 
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/97dd7b80-960e-44e7-af2c-2f62e5798b5f" />
 
-# The Submission Process
+# Steps
 
 1. Authorized users fill out the book submission form with one or more books.
    - Books in progress are stored in the Vue template under `this.submissions`.
