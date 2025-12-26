@@ -16,6 +16,27 @@ They can modify their public profile that is linked from books.
 
 <img width="345" height="217" alt="image" src="https://github.com/user-attachments/assets/4d7998e4-ef36-4cfa-a5b0-c41e7d50f491" />
 
+### How creators are linked to user accounts
+
+Creators are stored in `/people` and are linked to user accounts via `/USER_ID/profile/personId`. Creators can be invited by email using the invitation form on the dashboard. When they sign up using the invite link, their user account is automatically given the creator role, **but is not linked to `/people`.**
+
+When a new person submitted with the People Submission Form is approved, [updateSubmission](https://github.com/a-thousand-worlds/a-thousand-worlds/blob/3f155b6196b25ccf388abd39d6dcbbb4a7a45533/src/store/submissions/people.js#L131-L142) will update `/USER_ID/profile/personId` to the matching `/people` id (although it currently sets it to `sub.createdBy` which seems like a bug).
+
+- How can creators see their own books?
+  - Books show up on the person detail page but not the dashboard or profile.
+
+### How creators are linked to books
+
+`/books/BOOK_ID/creators/PERSON_ID/author`
+`/books/BOOK_ID/creators/PERSON_ID/illustrator`
+`/books/BOOK_ID/creators/PERSON_ID/author-illustrator`
+
+When a book submission is approved, any new creators will be added to the People directory.
+
+Existing creators can be [added](https://github.com/a-thousand-worlds/a-thousand-worlds/blob/3f155b6196b25ccf388abd39d6dcbbb4a7a45533/src/pages/BookEdit.vue#L94-L99) to or [removed](https://github.com/a-thousand-worlds/a-thousand-worlds/blob/3f155b6196b25ccf388abd39d6dcbbb4a7a45533/src/pages/BookEdit.vue#L121-L125) from a book on the BookEdit page.
+
+TODO:
+- Why can't I remove a creator from a book on the BookEdit page?
 
 ## 3. Contributor  
 
